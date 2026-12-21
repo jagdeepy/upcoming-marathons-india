@@ -17,9 +17,31 @@
     "name": "Revolution Run 2027",
     "date": "2027-01-31",
     "location": "Bhartiya City, North Bengaluru",
-    "distance": "10 KM",
-    "details": "Registration coupon code: COMMUNITY15",
-    "registration_url": "https://www.revolutionruns.com/",
-    "coupon_code": "COMMUNITY15"
+    "distance": "All categories",
+    "details": "Race starts at 6:00 AM.",
+    "registration_url": "https://www.revolutionruns.com/register.php",
+    "coupon_code": "COMMUNITY15",
+    "categories": [
+      {
+        "name": "10K Run",
+        "fee": "₹1,399"
+      },
+      {
+        "name": "5K Run",
+        "fee": "₹999"
+      },
+      {
+        "name": "3 KM Run",
+        "fee": "₹699"
+      },
+      {
+        "name": "1.5K Run",
+        "fee": "₹599"
+      },
+      {
+        "name": "1.5K Kids Run",
+        "fee": "₹499"
+      }
+    ]
   }
 ]
